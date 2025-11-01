@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi there, I'm Jannatun Nur Niha 👋
 
-<!--
-**Nur-Niha/Nur-Niha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![Profile Views](https://komarev.com/ghpvc/?username=Nur-Niha&color=blue)
+![GitHub followers](https://img.shields.io/github/followers/Nur-Niha?label=Followers)
+![GitHub stars](https://img.shields.io/github/stars/Nur-Niha?label=Stars)
 
-Here are some ideas to get you started:
+## 🌟 About Me
+- 💻 **Developer & Data Science Enthusiast**
+- 📍 Chattogarm, Bangladesh
+- 🧁 Baking lover | 🎨 Graphic Designer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Skills & Technologies
+- **Programming:** Python, C (basic)
+- **Machine Learning & Deep Learning:**  
+  - Model building, data visualization, computer vision, image preprocessing  
+  - Python libraries: TensorFlow, scikit-learn, NumPy, Pandas, Matplotlib
+- **Web:** HTML, CSS
+- **Other:** Git, Linux
+
+## 🎨 Non-Tech Passion
+- Graphic Design (see my work on Behance)
+- Baking
+
+## 📊 GitHub Stats
+![Nur-Niha's GitHub stats](https://github-readme-stats.vercel.app/api?username=Nur-Niha&show_icons=true&hide_title=true)
+
+## 📫 Connect With Me
+- [Facebook](https://www.facebook.com/jannatunnurniha/)
+- [Email](mailto:jannatunnurniha@gmail.com)
+- [Behance](https://www.behance.net/nihaillustrates)
+- [GitHub Profile](https://github.com/Nur-Niha)
+
+---
+
+_Thanks for visiting my profile!_
